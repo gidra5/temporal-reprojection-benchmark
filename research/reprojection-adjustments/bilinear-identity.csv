@@ -1,0 +1,67 @@
+yaw_deg,coordinate_variant,region,all_taps_match_pct,renormalized_matching_taps_pct
+0,FP32,star,82.40297001051643,83.52095876004884
+0,FP32,marked facet,80.19292138091095,80.93269509718596
+0,high-low,star,99.74767615027915,99.77026178158283
+0,high-low,marked facet,100.0,100.0
+0,FP32 + identity,star,100.0,100.0
+0,FP32 + identity,marked facet,100.0,100.0
+0,high-low + identity,star,100.0,100.0
+0,high-low + identity,marked facet,100.0,100.0
+0,identity + Jacobian,star,100.0,100.0
+0,identity + Jacobian,marked facet,100.0,100.0
+0,identity + second projection,star,99.99929419902176,100.0
+0,identity + second projection,marked facet,100.0,100.0
+0,identity + both,star,99.99929419902176,100.0
+0,identity + both,marked facet,100.0,100.0
+0,default: identity + standard XY,star,100.0,100.0
+0,default: identity + standard XY,marked facet,100.0,100.0
+0,XY + Jacobian,star,100.0,100.0
+0,XY + Jacobian,marked facet,100.0,100.0
+0,XY + second projection,star,99.99964709951088,100.0
+0,XY + second projection,marked facet,100.0,100.0
+0,XY + both,star,99.99964709951088,100.0
+0,XY + both,marked facet,100.0,100.0
+1,FP32,star,76.35496142797655,78.94560391860703
+1,FP32,marked facet,71.6782709602553,75.81955323469684
+1,high-low,star,76.35531432846567,78.94701552056351
+1,high-low,marked facet,71.68552364374818,75.82680591818973
+1,FP32 + identity,star,76.35743173140038,78.94807422203087
+1,FP32 + identity,marked facet,71.68552364374818,75.82680591818973
+1,high-low + identity,star,76.35531432846567,78.94701552056351
+1,high-low + identity,marked facet,71.68552364374818,75.82680591818973
+1,identity + Jacobian,star,95.49416655491486,98.39147957059069
+1,identity + Jacobian,marked facet,91.86974180446765,96.3954163040325
+1,identity + second projection,star,96.05633703408313,99.18762307404559
+1,identity + second projection,marked facet,94.88685813751087,99.48505947200465
+1,identity + both,star,95.80013127898195,98.88483445438055
+1,identity + both,marked facet,92.08732230925443,96.8595880475776
+1,default: identity + standard XY,star,96.07362915805001,99.2405581474136
+1,default: identity + standard XY,marked facet,95.2422396286626,99.96373658253553
+1,XY + Jacobian,star,96.02634049250793,99.07116591263595
+1,XY + Jacobian,marked facet,94.43719176095155,99.10066724688134
+1,XY + second projection,star,96.07362915805001,99.2405581474136
+1,XY + second projection,marked facet,95.2422396286626,99.96373658253553
+1,XY + both,star,96.02634049250793,99.07116591263595
+1,XY + both,marked facet,94.43719176095155,99.10066724688134
+30,FP32,star,70.96899416302591,73.59739700599225
+30,FP32,marked facet,40.62228024369017,42.63852625471424
+30,high-low,star,70.96899416302591,73.59739700599225
+30,high-low,marked facet,40.61502756019728,42.63127357122135
+30,FP32 + identity,star,70.96828836204767,73.59669120501401
+30,FP32 + identity,marked facet,40.61502756019728,42.63127357122135
+30,high-low + identity,star,70.96899416302591,73.59739700599225
+30,high-low + identity,marked facet,40.61502756019728,42.63127357122135
+30,identity + Jacobian,star,89.21783135591426,92.26724448240086
+30,identity + Jacobian,marked facet,29.6562228024369,31.715984914418332
+30,identity + second projection,star,94.81165700895662,97.99658392326532
+30,identity + second projection,marked facet,68.52335364084712,71.10530896431679
+30,identity + both,star,90.64954864027442,93.80765511741
+30,identity + both,marked facet,37.48912097476066,39.947780678851174
+30,default: identity + standard XY,star,96.47805311858161,99.75649866250714
+30,default: identity + standard XY,marked facet,96.17783579924573,99.34000580214679
+30,XY + Jacobian,star,91.75095106681817,94.94540629433313
+30,XY + Jacobian,marked facet,95.0536698578474,98.29561937917029
+30,XY + second projection,star,96.47805311858161,99.75649866250714
+30,XY + second projection,marked facet,96.17783579924573,99.34000580214679
+30,XY + both,star,91.75095106681817,94.94540629433313
+30,XY + both,marked facet,95.0536698578474,98.29561937917029

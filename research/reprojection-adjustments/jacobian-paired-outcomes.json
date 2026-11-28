@@ -1,0 +1,20 @@
+{
+  "0": {
+    "lost": 0,
+    "gained": 0,
+    "lost_deeper_only": 0,
+    "lost_over_distance": 0
+  },
+  "1": {
+    "lost": 0,
+    "gained": 0,
+    "lost_deeper_only": 0,
+    "lost_over_distance": 0
+  },
+  "30": {
+    "lost": 0,
+    "gained": 0,
+    "lost_deeper_only": 0,
+    "lost_over_distance": 0
+  }
+}

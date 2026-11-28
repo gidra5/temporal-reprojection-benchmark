@@ -1,0 +1,43 @@
+model,translation_x,origin_each_axis,coordinates,method,region,pixels,success_pct,distance_mae_px,accepted_light_mae
+Cube,0.0,0 and 1024,relative,Bilinear,frame,2073600,100.0,6.298263687363864e-05,1.4774214821640563e-08
+Cube,0.0,0 and 1024,relative,Bilinear,object,407790,100.0,5.451944909108587e-05,2.656691338170016e-08
+Cube,0.0,0 and 1024,relative,Identity,frame,2073600,100.0,0.0,0.0
+Cube,0.0,0 and 1024,relative,Identity,object,407790,100.0,0.0,0.0
+Cube,0.0,0 and 1024,relative,Jacobian,frame,2073600,100.0,0.0,0.0
+Cube,0.0,0 and 1024,relative,Jacobian,object,407790,100.0,0.0,0.0
+Cube,0.0,0 and 1024,relative,Fixed point,frame,2073600,100.0,0.0,0.0
+Cube,0.0,0 and 1024,relative,Fixed point,object,407790,100.0,0.0,0.0
+Cube,0.0,0 and 1024,relative,Frustum planes,frame,2073600,100.0,7.380432088096641e-05,1.9704700802613832e-08
+Cube,0.0,0 and 1024,relative,Frustum planes,object,407790,100.0,7.505432436354417e-05,3.4350174762358474e-08
+Cube,0.0,0 and 1024,relative,Jacobian only,frame,2073600,100.0,6.297307399485214e-05,1.4774214821640563e-08
+Cube,0.0,0 and 1024,relative,Jacobian only,object,407790,100.0,5.451455766428122e-05,2.656691338170016e-08
+Cube,0.0,0 and 1024,relative,Fixed point only,frame,2073600,100.0,5.985211136175346e-05,1.4641760055473029e-08
+Cube,0.0,0 and 1024,relative,Fixed point only,object,407790,100.0,5.2983375689015654e-05,2.6342403868531618e-08
+Star,0.0,0 and 1024,relative,Bilinear,frame,2073600,100.0,6.530261997502524e-05,1.455345957282712e-08
+Star,0.0,0 and 1024,relative,Bilinear,object,283366,100.0,6.906091174995888e-05,2.6493351021379608e-08
+Star,0.0,0 and 1024,relative,Identity,frame,2073600,100.0,0.0,0.0
+Star,0.0,0 and 1024,relative,Identity,object,283366,100.0,0.0,0.0
+Star,0.0,0 and 1024,relative,Jacobian,frame,2073600,100.0,0.0,0.0
+Star,0.0,0 and 1024,relative,Jacobian,object,283366,100.0,0.0,0.0
+Star,0.0,0 and 1024,relative,Fixed point,frame,2073600,100.0,0.0,0.0
+Star,0.0,0 and 1024,relative,Fixed point,object,283366,100.0,0.0,0.0
+Star,0.0,0 and 1024,relative,Frustum planes,frame,2073600,100.0,7.605616700801841e-05,2.0234648319375185e-08
+Star,0.0,0 and 1024,relative,Frustum planes,object,283366,100.0,8.955107291768975e-05,3.61873408073781e-08
+Star,0.0,0 and 1024,relative,Jacobian only,frame,2073600,100.0,6.528718077856906e-05,1.4553545806398846e-08
+Star,0.0,0 and 1024,relative,Jacobian only,object,283366,100.0,6.901258841704615e-05,2.649356136646256e-08
+Star,0.0,0 and 1024,relative,Fixed point only,frame,2073600,100.0,6.164597210785153e-05,1.45387450713854e-08
+Star,0.0,0 and 1024,relative,Fixed point only,object,283366,100.0,6.415464841123545e-05,2.7139544262771653e-08
+U-channel,0.0,0 and 1024,relative,Bilinear,frame,2073600,100.0,6.597325913563819e-05,1.5083272349632656e-08
+U-channel,0.0,0 and 1024,relative,Bilinear,object,374974,100.0,6.878940622226246e-05,3.0601010464639977e-08
+U-channel,0.0,0 and 1024,relative,Identity,frame,2073600,100.0,0.0,0.0
+U-channel,0.0,0 and 1024,relative,Identity,object,374974,100.0,0.0,0.0
+U-channel,0.0,0 and 1024,relative,Jacobian,frame,2073600,100.0,0.0,0.0
+U-channel,0.0,0 and 1024,relative,Jacobian,object,374974,100.0,0.0,0.0
+U-channel,0.0,0 and 1024,relative,Fixed point,frame,2073600,100.0,0.0,0.0
+U-channel,0.0,0 and 1024,relative,Fixed point,object,374974,100.0,0.0,0.0
+U-channel,0.0,0 and 1024,relative,Frustum planes,frame,2073600,100.0,7.474537326553063e-05,1.967520802281797e-08
+U-channel,0.0,0 and 1024,relative,Frustum planes,object,374974,100.0,7.851237602231175e-05,3.719324950038526e-08
+U-channel,0.0,0 and 1024,relative,Jacobian only,frame,2073600,100.0,6.596342290704381e-05,1.5083272349632656e-08
+U-channel,0.0,0 and 1024,relative,Jacobian only,object,374974,100.0,6.878326258823942e-05,3.0601010464639977e-08
+U-channel,0.0,0 and 1024,relative,Fixed point only,frame,2073600,100.0,6.284328560276771e-05,1.4980252874213166e-08
+U-channel,0.0,0 and 1024,relative,Fixed point only,object,374974,100.0,6.75892916925895e-05,3.051962958095244e-08
